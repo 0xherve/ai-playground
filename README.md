@@ -1,6 +1,6 @@
-# ai
+# AI Playground
 
-A small Bun-based CLI playground for OpenRouter. I’ll add new scripts here as I learn.
+A small Bun-based CLI playground with OpenRouter free models. I’ll add new scripts here as I learn.
 
 ## Prerequisites
 - [Bun](https://bun.com/docs/installation)
