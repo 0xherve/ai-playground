@@ -1,0 +1,19 @@
+{
+  "name": "ai",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "ask": "bun run first.ts ask"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^0.9.11",
+    "commander": "^14.0.3"
+  }
+}
